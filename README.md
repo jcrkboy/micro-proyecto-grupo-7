@@ -3,6 +3,7 @@
 - [Despliegue](#despliegue)
 - [Sleep-EDFx Studio: manual funcional de usuario](#sleep-edfx-studio-manual-funcional-de-usuario)
 
+---
 
 # Sleep-EDFx Studio · Clasificación automática de estadios del sueño
 
