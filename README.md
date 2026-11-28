@@ -195,6 +195,7 @@ dvc status
 
 Con los datos descargados y el entorno virtual activo, instala las dependencias con `python -m pip install -r requirements.txt` y abre `jupyter lab`. Si regeneras una colección como `datos/processed/`, revisa los cambios con `dvc status`. Quienes tengan acceso de escritura a R2 pueden registrar la colección con `dvc add datos/processed`, subir los datos con `dvc push` y guardar el puntero actualizado en Git. [EDA de Sleep Telemetry](Notebooks/EDA/EDA_Sleep_EEG_ST7242J0_datset/EDA_Sleep_EEG_dataset.ipynb)
 
+---
 
 # Sleep-EDFx Studio: manual funcional de usuario
 
@@ -225,7 +226,7 @@ Todas las capturas provienen de una ejecución real con un archivo de prueba (pa
 | Elemento | Requisito |
 |---|---|
 | Navegador | Chrome, Edge, Firefox o Safari con Internet. No requiere instalación ni inicio de sesión. |
-| Formato | EDF, **máximo 70 MiB**. |
+| Formato | EDF, **máximo 70 MiB**. [Archivo EDF descargable para la Demo](https://drive.google.com/file/d/1nLkdwtM021qdaeyaqNm154YZpVQTkO5N/view?usp=sharing) |
 | Frecuencia | Las señales que usa el modelo deben estar a **100 Hz**. |
 | Señales obligatorias | Al menos un EEG: **Fpz-Cz** o **Pz-Oz**. |
 | Señales opcionales | **EOG horizontal** y **EMG submental**. |
@@ -270,7 +271,7 @@ En **Nombre o identificador del paciente**, escriba el nombre o código del estu
 
 ### Paso 4. Seleccionar el archivo EDF
 
-1. Haga clic en **Selecciona un archivo EDF**.
+1. Haga clic en **Selecciona un archivo EDF**.  [Archivo EDF descargable para la Demo](https://drive.google.com/file/d/1nLkdwtM021qdaeyaqNm154YZpVQTkO5N/view?usp=sharing)
 2. Elija el archivo `.edf` en la ventana del sistema operativo.
 3. La tarjeta muestra el nombre y el tamaño del archivo. Para cambiarlo, pulse **Reemplazar**.
 
