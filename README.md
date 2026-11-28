@@ -1,3 +1,9 @@
+## Menú
+
+- [Despliegue](#despliegue)
+- [Sleep-EDFx Studio: manual funcional de usuario](#sleep-edfx-studio-manual-funcional-de-usuario)
+
+
 # Sleep-EDFx Studio · Clasificación automática de estadios del sueño
 
 Sleep-EDFx Studio es la aplicación del proyecto final de la Maestría en Inteligencia Artificial **«Clasificación automática de estadios del sueño mediante aprendizaje de máquina a partir de señales de EEG de polisomnografía»**, propuesto por el Grupo de Ingeniería Biomédica de la Universidad de los Andes. Para apoyar la revisión profesional de un registro EDF, genera un hipnograma preliminar que asigna a cada época de 30 segundos uno de cinco estadios (vigilia, N1, N2, N3 o REM).
